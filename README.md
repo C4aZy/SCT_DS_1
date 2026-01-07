@@ -42,4 +42,4 @@ Conclusion
 The analysis confirms that most countries maintain a balanced gender distribution, with only a small number showing significant deviation. These visualizations provide a clear, intuitive understanding of global population gender patterns in 2024.
  
 
-![Uploading image.png…]()
+
